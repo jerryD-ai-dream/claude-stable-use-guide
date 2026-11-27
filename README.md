@@ -50,4 +50,4 @@ Accio magic:原稿 2026-10-14 · 公开整理 2026-11-14
 - 改动前备份已有配置。每完成一步，在仓库外的私有 `部署进度.md` 记录怎么测、实际结果和下一步。
 - 服务器地址、账号、密钥、节点二维码和原始日志留在私有目录。Claude 可用性以实际所在地和服务政策为准。 [Anthropic 支持地区政策](https://www.anthropic.com/legal/supported-regions)
 
-网络搭建结构参考 [markjizhi 的原教程](https://github.com/markjizhi/claude-anti-ban-stable-use/tree/main/docs/us-residential-network)。
+

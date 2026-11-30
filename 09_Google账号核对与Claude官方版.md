@@ -20,8 +20,9 @@
 
 1. 在第 06 步验证过的 AdsPower 环境里打开 [Anthropic 官方下载页](https://claude.com/download)，选 Windows 对应架构。下载后在安装包属性查看数字签名；可用 PowerShell 的 `Get-AuthenticodeSignature -LiteralPath <安装包路径>` 检查，结果应为 `Valid`，签名方为 Anthropic, PBC。
 2. 保持第 05 步验证过的 Windows 配置，运行官方安装包。本次从 Anthropic 官方下载，跳过第三方安装包及其签名处理。安装器可能另外下载组件，可在 Clash 的连接列表核对下载域名及代理组。
-3. 从 Windows 开始菜单打开 Claude，使用同一账号。发送一条测试消息，同时按 [第 05 步](05_Windows国内外分流.md) 查看桌面进程对应的实际连接。把「打开登录页」「收到回复」「请求命中预期节点」分别记录。
-4. 若以后要用桌面 Cowork 处理文件或多步骤工作，按官方说明确认付费计划和 Windows 虚拟机平台。普通桌面聊天直接用 Windows 官方安装包，无需另装 Docker 或 Linux。 [Windows 官方安装要求](https://support.claude.com/en/articles/12622703-deploy-claude-desktop-for-windows)
+3. 登录前确认已启用 [第 05 步的 Windows 桌面端分流规则](05_Windows国内外分流.md#补上-windows-claude-桌面端-udp-443-规则)。从开始菜单打开 Claude，在应用里点「开始使用」或「登录」。若应用打开 Chrome，用网页版测试通过的同一账号完成登录。浏览器显示 **Open Claude** 时，点击它返回桌面应用。
+4. 在桌面版发一条简短测试消息，同时到 Clash「连接」核对 `claude.exe` 的 TCP 请求是否命中预期代理组。分别记录「浏览器授权成功并返回桌面」「桌面收到完整回复」「桌面连接命中预期代理组」。出现错误时，按 [第 08 步](08_验收与日常排查.md) 处理。
+5. 若以后要用桌面 Cowork 处理文件或多步骤工作，按官方说明确认付费计划和 Windows 虚拟机平台。普通桌面聊天直接用 Windows 官方安装包，无需另装 Docker 或 Linux。 [Windows 官方安装要求](https://support.claude.com/en/articles/12622703-deploy-claude-desktop-for-windows)
 
 ### macOS
 

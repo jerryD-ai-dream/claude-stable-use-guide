@@ -4,6 +4,8 @@
 
 ## 安卓　荣耀 Magic6 与 v2rayNG
 
+[查看安卓详细设置（包名匹配、浏览器分流和验证）](安卓手机-v2rayNG-分流设置.md)。
+
 1. 从开发者发布页安装 v2rayNG，选择适合手机架构的版本。荣耀 Magic6 的旧记录采用 arm64-v8a。 [v2rayNG 官方发布页](https://github.com/2dust/v2rayNG/releases/latest)
 2. 在 v2rayNG 点「＋ → 扫描二维码」，扫电脑上第 04 步节点的私有二维码。选中导入的 Shadowsocks 节点。
 3. 先备份已有路由。进入「菜单 → 路由设置 → 导入预定义规则集」，选择「绕过大陆（Whitelist）」并确认当前启用的规则。不同版本的菜单文字可能略有区别。
